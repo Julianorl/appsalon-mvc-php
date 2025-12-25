@@ -1,0 +1,22 @@
+{
+    "name": "orjuelastoledos/app-salon_php_mvc_js_sass",
+    "description": "proyecto",
+    "autoload": {
+        "psr-4": {
+              "MVC\\" : "./",
+            "Controllers\\" : "./controllers",
+            "Model\\" : "./models",
+            "Classes\\" : "./classes"
+        }
+    },
+    "authors": [
+        {
+            "name": "Julianorl",
+            "email": "160295922+Julianorl@users.noreply.github.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
